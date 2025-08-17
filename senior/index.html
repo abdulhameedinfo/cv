@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Abdul Hameed – Senior Software Engineer | CV</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- TailwindCSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ["Inter", "ui-sans-serif", "system-ui"],
+            mono: ["JetBrains Mono", "ui-monospace", "SFMono-Regular"]
+          },
+          colors: {
+            brand: {
+              50: "#f0f8ff",
+              100: "#e6f2ff",
+              200: "#cce5ff",
+              300: "#b3d8ff",
+              400: "#80bdff",
+              500: "#4da2ff",
+              600: "#1a87ff",
+              700: "#006fe6",
+              800: "#0057b3",
+              900: "#003b73"
+            }
+          },
+          boxShadow: {
+            glass: "0 10px 30px rgba(0,0,0,0.08)",
+          }
+        }
+      },
+      darkMode: 'class'
+    }
+  </script>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+
+  <style>
+    /* Print styles (A4) */
+    @media print {
+      body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+      .no-print { display: none !important; }
+      .page { box-shadow: none !important; margin: 0 !important; }
+    }
+
+    /* Fancy glass card */
+    .glass {
+      background: linear-gradient(135deg, rgba(255,255,255,0.65), rgba(255,255,255,0.4));
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+    }
+    .dark .glass {
+      background: linear-gradient(135deg, rgba(17,24,39,0.7), rgba(17,24,39,0.5));
+    }
+
+    /* Timeline */
+    .timeline:before {
+      content: "";
+      position: absolute;
+      left: 1rem;
+      top: 0.25rem;
+      bottom: 0.25rem;
+      width: 2px;
+      background: linear-gradient(180deg, #4da2ff, #9333ea);
+      opacity: 0.35;
+    }
+  </style>
+</head>
+<body class="bg-gradient-to-br from-slate-50 via-white to-slate-100 dark:from-slate-900 dark:via-slate-950 dark:to-black text-slate-800 dark:text-slate-100">
+
+  <!-- Top Controls -->
+  <div class="no-print sticky top-0 z-50 backdrop-blur border-b border-slate-200/60 dark:border-slate-700/60 bg-white/70 dark:bg-slate-900/50">
+    <div class="mx-auto max-w-5xl px-4 py-3 flex items-center justify-between">
+      <div class="flex items-center gap-2">
+        <span class="inline-flex h-8 w-8 items-center justify-center rounded-xl bg-brand-600 text-white shadow">
+          <i class="bi bi-code-slash"></i>
+        </span>
+        <span class="font-semibold tracking-tight">Abdul Hameed — CV</span>
+      </div>
+      <div class="flex items-center gap-2">
+        <button id="toggleDark" class="btn btn-light dark:btn-outline-light rounded-xl !px-3 !py-2 border border-slate-300/70 dark:border-slate-700/70">
+          <i class="bi bi-moon-stars"></i> <span class="ms-1 hidden sm:inline">Theme</span>
+        </button>
+        <button onclick="window.print()" class="btn btn-primary rounded-xl !px-3 !py-2">
+          <i class="bi bi-printer"></i> <span class="ms-1 hidden sm:inline">Print / PDF</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Page Container -->
+  <main class="mx-auto max-w-5xl px-4 sm:px-6 md:px-8 py-6 md:py-10">
+    <section class="page shadow-glass glass rounded-3xl p-6 md:p-10 border border-slate-200/70 dark:border-slate-700/70">
+
+      <!-- Header -->
+      <header class="flex flex-col md:flex-row md:items-start md:justify-between gap-6">
+        <div class="md:flex-1">
+          <h1 class="text-3xl md:text-5xl font-extrabold tracking-tight text-slate-900 dark:text-white">
+            Abdul Hameed
+          </h1>
+          <p class="mt-2 text-base md:text-lg text-slate-600 dark:text-slate-300 max-w-lg">
+            Senior Software Engineer • .NET Core • Vue.js • React • Cloud & Microservices
+          </p>
+        </div>
+
+        <div class="md:flex-[1.2] grid sm:grid-cols-2 gap-3 text-sm">
+          <a href="mailto:informhameed@gmail.com"
+            class="group inline-flex items-center gap-2 rounded-xl border border-slate-200/70 dark:border-slate-700/70 px-3 py-2 hover:bg-slate-900 hover:text-white transition">
+            <i class="bi bi-envelope-open"></i><span>informhameed@gmail.com</span>
+          </a>
+          <a href="tel:+923329794081"
+            class="group inline-flex items-center gap-2 rounded-xl border border-slate-200/70 dark:border-slate-700/70 px-3 py-2 hover:bg-slate-900 hover:text-white transition">
+            <i class="bi bi-telephone"></i><span>+92 332 9794081</span>
+          </a>
+          <a href="https://linkedin.com/in/abdulhameedinfo" target="_blank"
+            class="group inline-flex items-center gap-2 rounded-xl border border-slate-200/70 dark:border-slate-700/70 px-3 py-2 hover:bg-[#0a66c2] hover:text-white transition">
+            <i class="bi bi-linkedin"></i><span>linkedin.com/in/abdulhameedinfo</span>
+          </a>
+          <a href="https://github.com/abdulhameedinfo" target="_blank"
+            class="group inline-flex items-center gap-2 rounded-xl border border-slate-200/70 dark:border-slate-700/70 px-3 py-2 hover:bg-slate-900 hover:text-white transition">
+            <i class="bi bi-github"></i><span>github.com/abdulhameedinfo</span>
+          </a>
+        </div>
+      </header>
+
+
+      <!-- Summary -->
+      <section class="mt-8">
+        <h2 class="text-xl font-bold flex items-center gap-2"><i class="bi bi-stars"></i> Profile Summary</h2>
+        <p class="mt-3 leading-7 text-slate-700 dark:text-slate-300">
+          Highly skilled Senior Software Engineer with a strong background in .NET Core, Vue.js, React, and cloud-based architectures. Proven expertise in designing scalable, high-performance web applications and RESTful APIs. Passionate about SOLID principles, microservices architecture, and DevOps best practices. Proficient in Docker, Kubernetes, RabbitMQ, and CI/CD automation.
+        </p>
+      </section>
+
+      <!-- Skills & Tech -->
+      <section class="mt-8 grid lg:grid-cols-3 gap-6">
+        <div class="lg:col-span-2">
+          <h2 class="text-xl font-bold flex items-center gap-2"><i class="bi bi-tools"></i> Technical Skills</h2>
+          <div class="mt-4 grid sm:grid-cols-2 gap-4">
+            <div class="p-4 rounded-2xl border border-slate-200/70 dark:border-slate-700/70">
+              <h3 class="font-semibold mb-2">Programming & Frameworks</h3>
+              <div class="flex flex-wrap gap-2">
+                <span class="badge text-bg-primary">.NET 6+/Core</span>
+                <span class="badge text-bg-secondary">ASP.NET</span>
+                <span class="badge text-bg-dark">C#</span>
+                <span class="badge text-bg-info">TypeScript</span>
+                <span class="badge text-bg-light text-slate-700">JavaScript</span>
+              </div>
+            </div>
+            <div class="p-4 rounded-2xl border border-slate-200/70 dark:border-slate-700/70">
+              <h3 class="font-semibold mb-2">Frontend</h3>
+              <div class="flex flex-wrap gap-2">
+                <span class="badge text-bg-dark">Vue.js</span>
+                <span class="badge text-bg-secondary">React.js</span>
+                <span class="badge text-bg-primary">Angular (Adaptable)</span>
+                <span class="badge text-bg-info">Quasar</span>
+              </div>
+            </div>
+            <div class="p-4 rounded-2xl border border-slate-200/70 dark:border-slate-700/70">
+              <h3 class="font-semibold mb-2">Backend & Architecture</h3>
+              <div class="flex flex-wrap gap-2">
+                <span class="badge text-bg-primary">Microservices</span>
+                <span class="badge text-bg-secondary">REST APIs</span>
+                <span class="badge text-bg-dark">Entity Framework</span>
+                <span class="badge text-bg-info">SQL Server</span>
+              </div>
+            </div>
+            <div class="p-4 rounded-2xl border border-slate-200/70 dark:border-slate-700/70">
+              <h3 class="font-semibold mb-2">Cloud & DevOps</h3>
+              <div class="flex flex-wrap gap-2">
+                <span class="badge text-bg-primary">Docker</span>
+                <span class="badge text-bg-secondary">Kubernetes</span>
+                <span class="badge text-bg-dark">CI/CD</span>
+                <span class="badge text-bg-info">Azure Functions</span>
+              </div>
+            </div>
+            <div class="p-4 rounded-2xl border border-slate-200/70 dark:border-slate-700/70">
+              <h3 class="font-semibold mb-2">Messaging & Caching</h3>
+              <div class="flex flex-wrap gap-2">
+                <span class="badge text-bg-primary">RabbitMQ</span>
+                <span class="badge text-bg-secondary">Kafka</span>
+                <span class="badge text-bg-dark">Redis</span>
+              </div>
+            </div>
+            <div class="p-4 rounded-2xl border border-slate-200/70 dark:border-slate-700/70">
+              <h3 class="font-semibold mb-2">Other</h3>
+              <div class="flex flex-wrap gap-2">
+                <span class="badge text-bg-primary">SOLID</span>
+                <span class="badge text-bg-secondary">Design Patterns</span>
+                <span class="badge text-bg-dark">Agile/Scrum</span>
+                <span class="badge text-bg-info">ANTLR</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Education & Quick Facts -->
+        <aside class="lg:col-span-1">
+          <h2 class="text-xl font-bold flex items-center gap-2"><i class="bi bi-mortarboard"></i> Education</h2>
+          <div class="mt-3 p-4 rounded-2xl border border-slate-200/70 dark:border-slate-700/70">
+            <p class="font-semibold">B.Sc. in Computer Science</p>
+            <p class="text-sm text-slate-600 dark:text-slate-400">Kohat University of Science and Technology</p>
+            <p class="text-sm text-slate-600 dark:text-slate-400">2011 – 2016</p>
+          </div>
+
+          <h2 class="mt-6 text-xl font-bold flex items-center gap-2"><i class="bi bi-stars"></i> Tools & Tech</h2>
+          <div class="mt-3 p-4 rounded-2xl border border-slate-200/70 dark:border-slate-700/70">
+            <div class="flex flex-wrap gap-2">
+              <span class="badge text-bg-dark">C#</span>
+              <span class="badge text-bg-secondary">TypeScript</span>
+              <span class="badge text-bg-primary">Vue</span>
+              <span class="badge text-bg-info">React</span>
+              <span class="badge text-bg-dark">.NET Core</span>
+              <span class="badge text-bg-secondary">Web API</span>
+              <span class="badge text-bg-primary">SQL Server</span>
+              <span class="badge text-bg-info">PostgreSQL</span>
+              <span class="badge text-bg-dark">MySQL</span>
+              <span class="badge text-bg-secondary">Azure Cosmos DB</span>
+              <span class="badge text-bg-primary">Docker</span>
+              <span class="badge text-bg-info">Kubernetes</span>
+              <span class="badge text-bg-dark">Redis</span>
+              <span class="badge text-bg-secondary">RabbitMQ</span>
+              <span class="badge text-bg-primary">Kafka</span>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <!-- Experience -->
+      <section class="mt-10">
+        <div class="flex items-center gap-2">
+          <h2 class="text-xl font-bold"><i class="bi bi-briefcase"></i> Professional Experience</h2>
+          <span class="text-xs text-slate-500 dark:text-slate-400">(reverse‑chronological)</span>
+        </div>
+
+        <div class="mt-6 relative timeline pl-10 space-y-6">
+          <!-- ESCROWTAB -->
+          <article class="p-5 rounded-2xl border border-slate-200/70 dark:border-slate-700/70 hover:shadow-glass transition bg-white/70 dark:bg-slate-900/40">
+            <div class="absolute -left-1.5 top-6 h-3 w-3 rounded-full bg-brand-600 ring-4 ring-white dark:ring-slate-900"></div>
+            <header class="flex flex-wrap items-center justify-between gap-2">
+              <h3 class="font-semibold">Senior Full‑Stack Software Engineer – ESCROWTAB</h3>
+              <span class="text-sm text-slate-600 dark:text-slate-400">Islamabad (Remote) · 04/2024 – 09/2024</span>
+            </header>
+            <ul class="mt-3 list-disc ps-5 marker:text-brand-600 space-y-1">
+              <li>Engineered scalable APIs and services using .NET Core & Azure Functions.</li>
+              <li>Collaborated with QA to ensure seamless production deployments.</li>
+              <li>Designed microservices architectures following SOLID principles.</li>
+              <li>Developed complex UIs with Vue.js & React; occasional Angular projects.</li>
+              <li>Integrated Docker & Kubernetes for optimized containerized deployments.</li>
+            </ul>
+          </article>
+
+          <!-- MOTOCLE -->
+          <article class="p-5 rounded-2xl border border-slate-200/70 dark:border-slate-700/70 hover:shadow-glass transition bg-white/70 dark:bg-slate-900/40">
+            <div class="absolute -left-1.5 top-6 h-3 w-3 rounded-full bg-purple-600 ring-4 ring-white dark:ring-slate-900"></div>
+            <header class="flex flex-wrap items-center justify-between gap-2">
+              <h3 class="font-semibold">Team Lead Full‑Stack Software Engineer – MOTOCLE, INC</h3>
+              <span class="text-sm text-slate-600 dark:text-slate-400">Islamabad (Remote) · 05/2023 – 03/2024</span>
+            </header>
+            <ul class="mt-3 list-disc ps-5 marker:text-purple-600 space-y-1">
+              <li>Led architecture for scalable web apps using ASP.NET Core & Vue‑Quasar.</li>
+              <li>Mentored junior engineers through code reviews & best practices.</li>
+              <li>Implemented RabbitMQ for async processing; improved reliability.</li>
+              <li>Enhanced CI/CD with Kubernetes & Docker‑based strategies.</li>
+            </ul>
+          </article>
+
+          <!-- GEEKS LTD -->
+          <article class="p-5 rounded-2xl border border-slate-200/70 dark:border-slate-700/70 hover:shadow-glass transition bg-white/70 dark:bg-slate-900/40">
+            <div class="absolute -left-1.5 top-6 h-3 w-3 rounded-full bg-emerald-600 ring-4 ring-white dark:ring-slate-900"></div>
+            <header class="flex flex-wrap items-center justify-between gap-2">
+              <h3 class="font-semibold">Senior Software Engineer – GEEKS LTD, UK</h3>
+              <span class="text-sm text-slate-600 dark:text-slate-400">Islamabad (Remote) · 08/2021 – 04/2023</span>
+            </header>
+            <ul class="mt-3 list-disc ps-5 marker:text-emerald-600 space-y-1">
+              <li>Developed & maintained enterprise apps using .NET Core & SQL Server.</li>
+              <li>Collaborated with BAs & leads to drive feature delivery.</li>
+              <li>Implemented automated testing with Selenium & unit tests.</li>
+            </ul>
+          </article>
+
+          <!-- MACHSOL -->
+          <article class="p-5 rounded-2xl border border-slate-200/70 dark:border-slate-700/70 hover:shadow-glass transition bg-white/70 dark:bg-slate-900/40">
+            <div class="absolute -left-1.5 top-6 h-3 w-3 rounded-full bg-rose-600 ring-4 ring-white dark:ring-slate-900"></div>
+            <header class="flex flex-wrap items-center justify-between gap-2">
+              <h3 class="font-semibold">Software Engineer – MACHSOL, INC</h3>
+              <span class="text-sm text-slate-600 dark:text-slate-400">Islamabad (Remote) · 03/2016 – 07/2021</span>
+            </header>
+            <ul class="mt-3 list-disc ps-5 marker:text-rose-600 space-y-1">
+              <li>Built web applications with ASP.NET Web Forms, MVC, C#, and VB.</li>
+              <li>Designed optimized SQL databases with stored procedures & indexes.</li>
+              <li>Created responsive UIs with Vue.js, Bootstrap, and jQuery.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- Footer / Extras -->
+      <section class="mt-10">
+        <div class="grid md:grid-cols-2 gap-6">
+          <div class="p-5 rounded-2xl border border-slate-200/70 dark:border-slate-700/70">
+            <h3 class="font-semibold mb-2 flex items-center gap-2"><i class="bi bi-diagram-3"></i> Software Architecture</h3>
+            <p class="text-slate-700 dark:text-slate-300 text-sm leading-6">
+              SOLID Principles · Design Patterns · Microservices · Event‑driven systems · Observability · Clean CI/CD.
+            </p>
+          </div>
+          <div class="p-5 rounded-2xl border border-slate-200/70 dark:border-slate-700/70">
+            <h3 class="font-semibold mb-2 flex items-center gap-2"><i class="bi bi-diagram-2"></i> Messaging & Event Processing</h3>
+            <p class="text-slate-700 dark:text-slate-300 text-sm leading-6">
+              RabbitMQ · Kafka · Message Queues · Stream processing · Retry & dead‑letter strategies.
+            </p>
+          </div>
+        </div>
+      </section>
+
+    </section>
+
+    <!-- Mini Footer -->
+    <p class="mt-6 text-center text-xs text-slate-500 dark:text-slate-400">
+      Built with ❤️ using TailwindCSS + Bootstrap. Click "Print / PDF" to export.
+    </p>
+  </main>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    // Theme toggle with persistence
+    const root = document.documentElement; 
+    const key = 'cv-theme';
+    function applyTheme(t){
+      if(t === 'dark'){ root.classList.add('dark'); } else { root.classList.remove('dark'); }
+    }
+    function getPreferred(){
+      const saved = localStorage.getItem(key);
+      if(saved){ return saved; }
+      return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    }
+    applyTheme(getPreferred());
+    document.getElementById('toggleDark').addEventListener('click', () => {
+      const next = root.classList.contains('dark') ? 'light' : 'dark';
+      localStorage.setItem(key, next);
+      applyTheme(next);
+    });
+  </script>
+</body>
+</html>
